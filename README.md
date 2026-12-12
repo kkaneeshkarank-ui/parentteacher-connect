@@ -40,7 +40,7 @@ student-profile.html, messages.html, attendance.html, grades.html
 fees.html, meetings.html, events.html, reports.html, assignments.html
 css/style.css
 js/data.js, auth.js, app.js, pages/*.js
-docs/project-report.md, docs/demo-script.md
+docs/project-report.md, docs/project-report.docx, docs/demo-script.md
 DEPLOYMENT.md
 ```
 

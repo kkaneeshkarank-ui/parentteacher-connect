@@ -25,4 +25,6 @@ This project provided practical experience in planning a multi-page application 
 
 The main challenge was delivering end-to-end interactions without a backend. Authentication, data persistence, email notifications, and payment steps therefore use local browser storage and simulated flows. This makes the prototype convenient to run but means users do not share changes across devices, and client-side role checks are not secure authorization. The project addresses interface complexity by centralizing seeded data, persistence helpers, navigation, and common UI behavior, while keeping page workflows in separate scripts. External CDN libraries also require an internet connection.
 
+## Conclusion
+
 A production release would need secure server-side authentication and authorization, a shared database, and real payment and email integrations. Within the frontend-only scope, ParentTeacher Connect demonstrates the core experience of a connected school portal and provides a foundation for those later services.
