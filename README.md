@@ -20,7 +20,7 @@ HTML5, CSS3, vanilla JavaScript, localStorage, Bootstrap Icons, Inter via Google
 
 ## Run locally
 
-Open `index.html` in a modern browser or serve this directory using `python -m http.server 8000` from `outputs/`, then visit `http://localhost:8000`.
+Open `index.html` in a modern browser or serve this directory using `python -m http.server 8000` from the repository root, then visit `http://localhost:8000`.
 
 ## Demo credentials
 
